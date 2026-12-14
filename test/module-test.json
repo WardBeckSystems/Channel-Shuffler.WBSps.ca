@@ -1,0 +1,9 @@
+{
+  "views": [
+    {"view": "shuffler", "minModules": 5, "models": ["M468S"]}
+  ],
+  "rust": {"crates": ["wbs-m468s"]},
+  "api": [
+    {"path": "/api/racks", "keys": ["modules", "racks"]}
+  ]
+}
