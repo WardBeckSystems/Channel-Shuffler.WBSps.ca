@@ -18,6 +18,7 @@
  */
 
 import type { InsertFace, Panel, PanelItem, Setting } from '../../src/modules/insert-rack';
+import { keyName } from '../../src/modules/insert-kit';
 import { racks } from '../../src/audio/engine/racks';
 
 /** The width of the panel (two modules), its centre line. Why: 16 × 16 keys need two units (the user's "2 or 3"). */
@@ -54,7 +55,8 @@ const PANEL: Panel = {
     { kind: 'led', label: 'IN', at: [C + 30, 58], colour: 'red', meter: 'lamp' },
     { kind: 'wire', from: [C + 30, 58], to: [C + 30, 46] },
     { kind: 'push', key: 'insert', label: 'IN (lit: shuffled)', at: [C + 30, 46], d: 9, colour: 'red' },
-    { kind: 'text', at: [C + 39, 42], s: 'IN', size: 2.4 },
+    // its short name letter over letter beside the key (user, 2026-12-13: every on key named as the M466's EQ / INS)
+    keyName('SHUF', [C + 30, 46]),
   ],
 };
 
