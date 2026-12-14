@@ -48,8 +48,8 @@ const PANEL: Panel = {
     ...PRESETS.map(([v, legend, label], k): PanelItem => (
       { kind: 'push', key: 'preset', label, at: [C - 3 * PITCH + k * PITCH, 77], w: 13.4, d: 10, colour: 'white', value: v, square: true, legend })),
     { kind: 'text', at: [C, 67.5], s: 'PRESET' },
-    { kind: 'push', key: 'law_db', label: 'SUM LAW -3 dB: two inputs on one output each at 1/√2 (the power stays)', at: [16, 52], w: 13.4, d: 9, colour: 'black', value: 3, square: true, legend: ['-3 dB'] },
-    { kind: 'push', key: 'law_db', label: 'SUM LAW -6 dB: two inputs on one output each at 1/2 (a correlated pair keeps its level)', at: [31.3, 52], w: 13.4, d: 9, colour: 'black', value: 6, square: true, legend: ['-6 dB'] },
+    { kind: 'push', key: 'law_db', label: 'SUM LAW -3 dB: two inputs on one output each at 1/√2 (the power stays)', at: [16, 52], w: 13.4, d: 9, colour: 'white', value: 3, square: true, legend: ['-3 dB'] },
+    { kind: 'push', key: 'law_db', label: 'SUM LAW -6 dB: two inputs on one output each at 1/2 (a correlated pair keeps its level)', at: [31.3, 52], w: 13.4, d: 9, colour: 'white', value: 6, square: true, legend: ['-6 dB'] },
     { kind: 'text', at: [23.65, 43], s: 'SUM LAW' },
     { kind: 'led', label: 'IN', at: [C + 30, 58], colour: 'red', meter: 'lamp' },
     { kind: 'wire', from: [C + 30, 58], to: [C + 30, 46] },
