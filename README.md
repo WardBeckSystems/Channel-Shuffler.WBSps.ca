@@ -2,8 +2,8 @@
 
 The **M468S Channel Shuffler** of the Ward-Beck XTM (PROCESSING → SHUFFLER, beside TRIM): one flow in, 1 … 16 channels
 (as many as its source has), and the same number out; every output takes the inputs its column of a small crosspoint
-matrix picks. As an insert on any flow in the Audio Tap. Two modules wide, five in a rack of ten. New in 2026|59
-(user, 2026-12-13, at the TRIM rack: "we also need a channel shuffler. so N inputs can be shuffled 1:1 or 1 to some or
+matrix picks. As an insert on any flow in the Audio Tap. Two modules wide, five in a bucket of ten. New in 2026|59
+(user, 2026-12-13, at the TRIM bucket: "we also need a channel shuffler. so N inputs can be shuffled 1:1 or 1 to some or
 one to 2 or 1:1, so there needs to be a small matrix on the module for shuffling as well"), numbered in the M468
 family (8 Way Relay Switcher, M468AN Routing Switcher).
 
@@ -35,11 +35,11 @@ in a straight line over one block (at least 32 samples), and end exact. Output f
 |---|---|
 | [rust/src/lib.rs](rust/src/lib.rs) | `wbs-m468s`: the DSP (`Shuffler`: process, settings, set, meters) and its known-answer tests |
 | [web/M468S.ts](web/M468S.ts) | the face, as data for the XTM's `src/modules/insert-rack.ts` |
-| [web/index.ts](web/index.ts) | the rack of five (`SHUFFLER_FACES`, `ShufflerView`) |
+| [web/index.ts](web/index.ts) | the bucket of five (`SHUFFLER_FACES`, `ShufflerView`) |
 | [web/shuffler.css](web/shuffler.css) | the matrix, scaled to the panel |
 
 [Ward-Beck-Plugin-Core](https://github.com/WardBeckSystems/Ward-Beck-Plugin-Core) `inserts` wraps the crate as the
-insert `M468S` (the same DSP in the Tap's racks and in the XTM's WebAssembly); the
+insert `M468S` (the same DSP in the Tap's buckets and in the XTM's WebAssembly); the
 [Ward-Beck Audio Tap](https://github.com/WardBeckSystems/Ward-Beck-Audio-Tap) runs it (`apps/racks`, `/api/racks`),
 where this repo is also mounted at `modules/Channel-Shuffler.WBSps.ca`.
 
