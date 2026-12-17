@@ -1,9 +1,9 @@
-# Channel-Shuffler.WBSps.ca
+# M468S-Channel-Shuffler.WBSps.ca
 
 <!-- made:top -->
 | Module | What it does | Live module | Archive document | Core code |
 |---|---|---|---|---|
-| **M468S Channel Shuffler** | EACH OUTPUT PICKS ITS INPUTS | [#shuffler](https://xtm.wbsps.ca/#shuffler) | new; from [M468](https://github.com/WardBeckSystems/MODULES.ROUTING.M468) | [wbs-m468s](https://github.com/WardBeckSystems/Channel-Shuffler.WBSps.ca/tree/main/rust/src) |
+| **M468S Channel Shuffler** | EACH OUTPUT PICKS ITS INPUTS | [#shuffler](https://xtm.wbsps.ca/#shuffler) | new; from [M468](https://github.com/WardBeckSystems/MODULES.ROUTING.M468) | [wbs-m468s](https://github.com/WardBeckSystems/M468S-Channel-Shuffler.WBSps.ca/tree/main/rust/src) |
 <!-- /made:top -->
 
 The **M468S Channel Shuffler** of the Ward-Beck XTM (PROCESSING → SHUFFLER, beside TRIM): one flow in, 1 … 16 channels
@@ -157,7 +157,7 @@ All of them, with their values now: `GET /api/params`.
 <!-- made:hooks -->
 ### DSP and engine
 
-Crate [`wbs-m468s`](https://github.com/WardBeckSystems/Channel-Shuffler.WBSps.ca/tree/main/rust/src). The code states no latency.
+Crate [`wbs-m468s`](https://github.com/WardBeckSystems/M468S-Channel-Shuffler.WBSps.ca/tree/main/rust/src). The code states no latency.
 
 | Public item | What it does |
 |---|---|
@@ -196,7 +196,7 @@ In `Cargo.toml`:
 
 ```toml
 [dependencies]
-wbs-m468s = { git = "https://github.com/WardBeckSystems/Channel-Shuffler.WBSps.ca" }
+wbs-m468s = { git = "https://github.com/WardBeckSystems/M468S-Channel-Shuffler.WBSps.ca" }
 ```
 
 The example [rust/examples/use_it.rs](rust/examples/use_it.rs):

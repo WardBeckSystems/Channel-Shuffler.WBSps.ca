@@ -7,7 +7,7 @@
       "view": "shuffler",
       "archive": null,
       "from": "M468",
-      "core": { "repo": "WardBeckSystems/Channel-Shuffler.WBSps.ca", "path": "rust/src", "crate": "wbs-m468s" },
+      "core": { "repo": "WardBeckSystems/M468S-Channel-Shuffler.WBSps.ca", "path": "rust/src", "crate": "wbs-m468s" },
       "engine": { "plugin": "racks", "device": "M468S.*" },
       "io": { "in": "audio", "out": "audio" },
       "guide": [
