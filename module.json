@@ -14,7 +14,7 @@
         "PUSH the bottom screw to open RECEIVER.",
         "PICK the source at RECEIVER.",
         "PUSH a PRESET, such as SWAP L/R.",
-        "PUSH a matrix key: IN row, OUT column.",
+        "PUSH a matrix key: row in, column out.",
         "PICK the SUM LAW for mixed inputs.",
         "WATCH the matrix lamps. Red means signal."
       ]
