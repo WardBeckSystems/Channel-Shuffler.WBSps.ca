@@ -82,7 +82,7 @@ in a straight line over one block (at least 32 samples), and end exact. Output f
 | M468S | in | any MXL flow (RECEIVER) | 1 … 64 | the rate of the flow |
 | M468S | out | `wbs-rack-m468s`, named `<source>.Shuffled` | as the input | as the input |
 
-Control by a protocol: each line of [Parameters](#parameters) has the same path in NMOS IS-12, NMOS IS-07 (a tally), Ember+ and SMPTE ST 2138. By RPC, `racks/m468s/law_db` is `GetRacksM468sLawDb` and `SetRacksM468sLawDb`.
+Control by a protocol: each line of [Parameters](#parameters) has the same path in NMOS IS-12, NMOS IS-07 (a tally), Ember+ and SMPTE ST 2138. By RPC, `racks/m468s/law_db` is `GetRacksM468sLawDb` and `SetRacksM468sLawDb`; by OSC, the address `/racks/m468s/law_db`.
 <!-- /made:io -->
 
 ## API
