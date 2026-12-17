@@ -41,8 +41,8 @@ Hold the model number M468S for 0.6 s: the board opens.
 <!-- made:use -->
 Open the XTM at [#shuffler](https://xtm.wbsps.ca/#shuffler). The [Ward-Beck Audio Tap](https://github.com/WardBeckSystems/Ward-Beck-Audio-Tap) must run on the same computer.
 
-1. PUSH the bottom screw to open RECEIVER.
-2. PICK the source at RECEIVER.
+1. PUSH the bottom screw. PICK the source.
+2. PUSH the screw again to close it.
 3. PUSH a PRESET, such as SWAP L/R.
 4. PUSH a matrix key: row in, column out.
 5. PICK the SUM LAW for mixed inputs.

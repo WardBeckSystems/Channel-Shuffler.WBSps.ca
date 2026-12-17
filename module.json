@@ -11,8 +11,8 @@
       "engine": { "plugin": "racks", "device": "M468S.*" },
       "io": { "in": "audio", "out": "audio" },
       "guide": [
-        "PUSH the bottom screw to open RECEIVER.",
-        "PICK the source at RECEIVER.",
+        "PUSH the bottom screw. PICK the source.",
+        "PUSH the screw again to close it.",
         "PUSH a PRESET, such as SWAP L/R.",
         "PUSH a matrix key: row in, column out.",
         "PICK the SUM LAW for mixed inputs.",
