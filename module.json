@@ -1,0 +1,23 @@
+{
+  "modules": [
+    {
+      "model": "M468S",
+      "name": "Channel Shuffler",
+      "does": "EACH OUTPUT PICKS ITS INPUTS",
+      "view": "shuffler",
+      "archive": null,
+      "from": "M468",
+      "core": { "repo": "WardBeckSystems/Channel-Shuffler.WBSps.ca", "path": "rust/src", "crate": "wbs-m468s" },
+      "engine": { "plugin": "racks", "device": "M468S.*" },
+      "io": { "in": "audio", "out": "audio" },
+      "guide": [
+        "PUSH the bottom screw to open RECEIVER.",
+        "PICK the source at RECEIVER.",
+        "PUSH a PRESET, such as SWAP L/R.",
+        "PUSH a matrix key: IN row, OUT column.",
+        "PICK the SUM LAW for mixed inputs.",
+        "WATCH the matrix lamps. Red means signal."
+      ]
+    }
+  ]
+}
